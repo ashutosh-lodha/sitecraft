@@ -9,6 +9,7 @@ class Settings(BaseSettings):
 
     environment: Literal["local", "dev", "staging", "prod"] = "local"
     log_level: str = "INFO"
+    database_url: str
 
 
 @lru_cache
